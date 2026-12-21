@@ -9,8 +9,8 @@
 
 ## Download
 
-[![Download Installer](https://img.shields.io/badge/Download-Windows%20Installer-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Vasco-Geada/DisplayControl/releases/download/v0.2.2-installer/DisplayControl-Setup-0.2.2-x64.exe)
-[![Download Portable](https://img.shields.io/badge/Download-Portable%20Version-2EA44F?style=for-the-badge&logo=files&logoColor=white)](https://github.com/Vasco-Geada/DisplayControl/releases/download/v0.2.2-portable/DisplayControl-Portable-0.2.2-x64.zip)
+[![Download Installer](https://img.shields.io/badge/Download-Windows%20Installer-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Vasco-Geada/Display-Controller/releases/tag/v0.2.2-installer)
+[![Download Portable](https://img.shields.io/badge/Download-Portable%20Version-2EA44F?style=for-the-badge&logo=files&logoColor=white)](https://github.com/Vasco-Geada/Display-Controller/releases/tag/v0.2.2-portable)
 
 | Edition | Recommended for |
 | --- | --- |
