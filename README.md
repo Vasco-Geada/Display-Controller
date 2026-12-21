@@ -7,6 +7,18 @@
 ![Version](https://img.shields.io/badge/Version-0.2.2-blue?style=flat-square)
 ![Tests](https://img.shields.io/badge/Tests-37%20Passed-brightgreen?style=flat-square)
 
+## Download
+
+[![Download Installer](https://img.shields.io/badge/Download-Windows%20Installer-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Vasco-Geada/DisplayControl/releases/download/v0.2.2-installer/DisplayControl-Setup-0.2.2-x64.exe)
+[![Download Portable](https://img.shields.io/badge/Download-Portable%20Version-2EA44F?style=for-the-badge&logo=files&logoColor=white)](https://github.com/Vasco-Geada/DisplayControl/releases/download/v0.2.2-portable/DisplayControl-Portable-0.2.2-x64.zip)
+
+| Edition | Recommended for |
+| --- | --- |
+| Windows Installer | Regular use and Windows integration |
+| Portable Version | Quick access without installation |
+
+[View all releases](https://github.com/Vasco-Geada/DisplayControl/releases)
+
 **Display Control** is a lightweight desktop application for Windows 11 that allows users to manage multiple monitors through a single, accessible interface.
 
 Built with C#, .NET 10 and WPF, the application communicates directly with compatible monitors using the DDC/CI protocol, allowing users to adjust their physical display settings without navigating through individual monitor menus.
